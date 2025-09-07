@@ -2,12 +2,12 @@
 #![deny(clippy::correctness)]
 #![allow(clippy::let_and_return)]
 
-use anyhow::{bail, Context, Error, Result};
+use anyhow::{Context, Error, Result, bail};
 use argh::FromArgs;
 use regex::Regex;
 use std::{
     borrow::Borrow,
-    collections::{hash_map, HashMap},
+    collections::{HashMap, hash_map},
     fmt,
     hash::Hash,
     ops::Range,
