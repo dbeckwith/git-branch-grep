@@ -9,8 +9,8 @@ authors = ["Daniel Beckwith <djbsnx@gmail.com>"]
 edition = "2024"
 
 [dependencies]
-anyhow = "1.0.99"
-argh = "0.1.13"
+anyhow = "1.0.105"
+argh = "0.1.19"
 atty = "0.2.14"
-git2 = "0.20.2"
-regex = "1.11.2"
+git2 = "0.21.0"
+regex = "1.13.2"
